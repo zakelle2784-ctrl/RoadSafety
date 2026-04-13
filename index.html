@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Road & Rider Safety</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+🚦 Road & Rider Safety Awareness
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#signs">Road Signs</a>
+<a href="#dos">Do's</a>
+<a href="#donts">Don'ts</a>
+<a href="#quiz">Quiz</a>
+</nav>
+
+<section id="about">
+<h2>About Road Safety</h2>
+<p style="text-align:center; max-width:700px; margin:auto;">
+Road safety is essential for both drivers and riders. Following traffic rules,
+wearing proper gear, and staying alert can prevent accidents and save lives.
+</p>
+
+<p style="text-align:center; margin-top:20px;">
+🚴 Over 1.3 million people die each year due to road accidents worldwide.<br>
+⚠️ Most accidents are preventable with awareness and discipline.
+</p>
+</section>
+
+<section id="signs">
+<h2>Important Road Signs</h2>
+<div class="cards">
+
+<div class="card" onclick="toggle(this)">
+<img src="stop sign.png">
+<p>Stop Sign</p>
+<div class="extra">Always come to a complete stop before proceeding.</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<img src="yield sign.png">
+<p>Yield Sign</p>
+<div class="extra">Slow down and give way to other vehicles.</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<img src="pedestrian.png">
+<p>Pedestrian Crossing</p>
+<div class="extra">Watch for people crossing the road.</div>
+</div>
+
+</div>
+</section>
+
+<section id="dos">
+<h2>Do's for Riders</h2>
+<div class="cards">
+
+<div class="card do" onclick="toggle(this)">
+<img src="wearing a helmet.png">
+<p>Wear a helmet at all times</p>
+<div class="extra">Helmets reduce risk of head injury by up to 70%.</div>
+</div>
+
+<div class="card do" onclick="toggle(this)">
+<img src="following traffic rules.png">
+<p>Follow traffic signals</p>
+<div class="extra">Signals exist to maintain safe traffic flow.</div>
+</div>
+
+<div class="card do" onclick="toggle(this)">
+<img src="speed limit.png">
+<p>Maintain safe speed</p>
+<div class="extra">Speeding reduces reaction time and increases impact force.</div>
+</div>
+
+</div>
+</section>
+
+<section id="donts">
+<h2>Don'ts for Riders</h2>
+<div class="cards">
+
+<div class="card dont" onclick="toggle(this)">
+<img src="phone while driving.png">
+<p>Don't use phone while riding</p>
+<div class="extra">Distractions are a major cause of accidents.</div>
+</div>
+
+<div class="card dont" onclick="toggle(this)">
+<img src="drinking while driving.png">
+<p>Don't drink and drive</p>
+<div class="extra">Alcohol slows reaction time and impairs judgment.</div>
+</div>
+
+<div class="card dont" onclick="toggle(this)">
+<img src="ignoring signs.png">
+<p>Don't ignore road signs</p>
+<div class="extra">Signs are there to guide and protect you.</div>
+</div>
+
+</div>
+</section>
+
+<section id="quiz">
+<h2>Quick Safety Quiz</h2>
+<div class="quiz">
+<p id="question">Click below to test your knowledge!</p>
+<button onclick="startQuiz()">Start Quiz</button>
+<p id="result"></p>
+</div>
+</section>
+
+<div id="topBtn" onclick="scrollTop()">⬆</div>
+
+<footer>
+© 2026 Road Safety Awareness  | Stay Safe 🚴‍♂️
+GROUP 4 : LOZARITA, SORILLA, FRANCO, VALDEZ
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
